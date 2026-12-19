@@ -1,0 +1,11 @@
+{
+  "task": "detect",
+  "weights": "runs/detect_adapt/weights/last.pt",
+  "imgsz": 1280,
+  "split": "test",
+  "metrics/precision(B)": 0.8541368078314373,
+  "metrics/recall(B)": 0.8360661268556006,
+  "metrics/mAP50(B)": 0.8859624536455469,
+  "metrics/mAP50-95(B)": 0.5797543474855604,
+  "fitness": 0.5797543474855604
+}

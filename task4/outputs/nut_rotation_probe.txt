@@ -1,0 +1,28 @@
+
+== videotest_partA [4, 3, 2]
+  1-6 N4 unknown   -1.4deg | nut dabs= 0.44 net=  1.21 steps=3
+  7-15 N3 CCW -106.7deg | nut dabs= 0.56 net= -4.16 steps=8
+  16-21 N2 unknown    0.0deg | nut dabs= 0.23 net=  0.65 steps=5
+
+== videotest_partB [4, 2, 3, 1]
+  0-8 N4 CCW  -64.7deg | nut dabs= 0.45 net=  1.21 steps=4
+  9-18 N2 CCW  -52.5deg | nut dabs= 1.12 net= -5.00 steps=9
+  19-22 N3 CW   20.7deg | nut dabs=48.09 net=-143.35 steps=3
+  23-25 N1 CCW  -24.8deg | nut dabs= 0.00 net=  0.00 steps=0
+  26-30 N4 unknown    3.0deg | nut dabs=41.29 net=-123.86 steps=3
+  31-35 N2 CCW  -34.0deg | nut dabs= 1.49 net= -2.51 steps=3
+  36-38 N3 unknown    0.6deg | nut dabs= 0.91 net=  0.91 steps=1
+  39-50 N1 CW   28.2deg | nut dabs=16.62 net=128.75 steps=8
+  53-59 N3 unknown    0.0deg | nut dabs=54.71 net=-212.93 steps=4
+  65-76 N1 CW   51.0deg | nut dabs= 0.88 net=  0.69 steps=5
+  77-88 N4 CW   51.9deg | nut dabs=52.40 net=-45.83 steps=6
+
+== test_720_clipB_part1 [4, 2, 3, 1]
+  0-8 N4 CCW  -64.7deg | nut dabs= 0.45 net=  1.21 steps=4
+  9-20 N2 CW   40.5deg | nut dabs= 3.63 net= 23.63 steps=10
+  21-25 N3 unknown   -1.6deg | nut dabs=48.74 net=-140.89 steps=3
+  26-29 N1 CW   38.7deg | nut dabs=16.22 net= 31.11 steps=2
+  30-35 N4 unknown    4.8deg | nut dabs=59.82 net=-179.47 steps=3
+  36-42 N2 CW   52.7deg | nut dabs= 0.83 net=  3.27 steps=4
+  43-46 N3 unknown    2.7deg | nut dabs= 0.87 net=  1.74 steps=2
+  47-59 N1 CW   14.5deg | nut dabs=20.65 net=199.84 steps=10

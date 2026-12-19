@@ -1,0 +1,160 @@
+{
+  "sequence": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "full_sequence": [
+    3,
+    1,
+    2,
+    0,
+    3,
+    1,
+    2,
+    0,
+    2,
+    3,
+    2
+  ],
+  "verdict": {
+    "ok": true,
+    "reason": "",
+    "complete": true
+  },
+  "runs": [
+    {
+      "start": 0,
+      "end": 8,
+      "frames": 9,
+      "nut": 3,
+      "accum_deg": -71.0,
+      "pos": 2,
+      "neg": 3,
+      "steps": 5,
+      "direction": "CCW",
+      "consistency": 0.6
+    },
+    {
+      "start": 9,
+      "end": 17,
+      "frames": 9,
+      "nut": 1,
+      "accum_deg": -118.0,
+      "pos": 0,
+      "neg": 5,
+      "steps": 7,
+      "direction": "CCW",
+      "consistency": 1.0
+    },
+    {
+      "start": 18,
+      "end": 24,
+      "frames": 7,
+      "nut": 2,
+      "accum_deg": 24.9,
+      "pos": 2,
+      "neg": 1,
+      "steps": 4,
+      "direction": "CW",
+      "consistency": 0.67
+    },
+    {
+      "start": 25,
+      "end": 29,
+      "frames": 5,
+      "nut": 0,
+      "accum_deg": 26.9,
+      "pos": 1,
+      "neg": 0,
+      "steps": 1,
+      "direction": "CW",
+      "consistency": 1.0
+    },
+    {
+      "start": 30,
+      "end": 35,
+      "frames": 6,
+      "nut": 3,
+      "accum_deg": 65.4,
+      "pos": 2,
+      "neg": 1,
+      "steps": 3,
+      "direction": "CW",
+      "consistency": 0.67
+    },
+    {
+      "start": 36,
+      "end": 42,
+      "frames": 7,
+      "nut": 1,
+      "accum_deg": 33.7,
+      "pos": 1,
+      "neg": 0,
+      "steps": 2,
+      "direction": "CW",
+      "consistency": 1.0
+    },
+    {
+      "start": 43,
+      "end": 46,
+      "frames": 4,
+      "nut": 2,
+      "accum_deg": -3.6,
+      "pos": 0,
+      "neg": 2,
+      "steps": 2,
+      "direction": "unknown",
+      "consistency": 1.0
+    },
+    {
+      "start": 47,
+      "end": 64,
+      "frames": 18,
+      "nut": 0,
+      "accum_deg": -24.8,
+      "pos": 5,
+      "neg": 3,
+      "steps": 12,
+      "direction": "CCW",
+      "consistency": 0.62
+    },
+    {
+      "start": 75,
+      "end": 80,
+      "frames": 6,
+      "nut": 2,
+      "accum_deg": 0.0,
+      "pos": 0,
+      "neg": 0,
+      "steps": 1,
+      "direction": "unknown",
+      "consistency": 0.0
+    },
+    {
+      "start": 81,
+      "end": 92,
+      "frames": 12,
+      "nut": 3,
+      "accum_deg": 31.6,
+      "pos": 4,
+      "neg": 1,
+      "steps": 6,
+      "direction": "CW",
+      "consistency": 0.8
+    },
+    {
+      "start": 93,
+      "end": 151,
+      "frames": 59,
+      "nut": 2,
+      "accum_deg": -121.7,
+      "pos": 5,
+      "neg": 8,
+      "steps": 47,
+      "direction": "CCW",
+      "consistency": 0.62
+    }
+  ]
+}

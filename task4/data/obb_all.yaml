@@ -1,0 +1,10 @@
+path: "D:/task_yolo/task4/data/obb"
+train:
+  - "images/train"
+  - "images/val"
+val: "images/val"
+test: "images/test"
+nc: 2
+names:
+  0: wrench_head
+  1: valve_dot

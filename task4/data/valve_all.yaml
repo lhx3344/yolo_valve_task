@@ -1,0 +1,10 @@
+path: "D:/task_yolo/task4/data/valve"
+train:
+  - "images/train"
+  - "images/val"
+val: "images/val"
+test: "images/test"
+nc: 2
+names:
+  0: valve_body
+  1: valve_cover

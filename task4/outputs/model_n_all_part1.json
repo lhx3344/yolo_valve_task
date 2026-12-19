@@ -1,0 +1,130 @@
+{
+  "sequence": [
+    3,
+    1,
+    2
+  ],
+  "full_sequence": [
+    3,
+    1,
+    2,
+    3,
+    1,
+    2,
+    3
+  ],
+  "verdict": {
+    "ok": true,
+    "reason": "",
+    "complete": false
+  },
+  "runs": [
+    {
+      "start": 0,
+      "end": 8,
+      "frames": 9,
+      "nut": 3,
+      "accum_deg": 56.7,
+      "pos": 3,
+      "neg": 1,
+      "steps": 5,
+      "direction": "CW",
+      "consistency": 0.75
+    },
+    {
+      "start": 9,
+      "end": 17,
+      "frames": 9,
+      "nut": 1,
+      "accum_deg": 33.5,
+      "pos": 1,
+      "neg": 5,
+      "steps": 6,
+      "direction": "CW",
+      "consistency": 0.83
+    },
+    {
+      "start": 18,
+      "end": 24,
+      "frames": 7,
+      "nut": 2,
+      "accum_deg": 61.8,
+      "pos": 2,
+      "neg": 2,
+      "steps": 4,
+      "direction": "CW",
+      "consistency": 0.5
+    },
+    {
+      "start": 25,
+      "end": 32,
+      "frames": 8,
+      "nut": 3,
+      "accum_deg": 0.0,
+      "pos": 0,
+      "neg": 0,
+      "steps": 0,
+      "direction": "unknown",
+      "consistency": 0.0
+    },
+    {
+      "start": 35,
+      "end": 43,
+      "frames": 9,
+      "nut": 1,
+      "accum_deg": -45.1,
+      "pos": 0,
+      "neg": 1,
+      "steps": 3,
+      "direction": "CCW",
+      "consistency": 1.0
+    },
+    {
+      "start": 44,
+      "end": 48,
+      "frames": 5,
+      "nut": 2,
+      "accum_deg": 64.9,
+      "pos": 2,
+      "neg": 0,
+      "steps": 2,
+      "direction": "CW",
+      "consistency": 1.0
+    },
+    {
+      "start": 49,
+      "end": 59,
+      "frames": 11,
+      "nut": 3,
+      "accum_deg": -2.0,
+      "pos": 5,
+      "neg": 1,
+      "steps": 6,
+      "direction": "unknown",
+      "consistency": 0.83
+    }
+  ],
+  "pair_distances": [
+    {
+      "a": 3,
+      "b": 1,
+      "canonical_dist": 1.4142,
+      "diagonal": true
+    }
+  ],
+  "quad_stats": {
+    "frames": 59,
+    "side_mean_px": 125.28,
+    "diag_mean_px": 174.71,
+    "diag_side_ratio_mean": 1.4026,
+    "diag_side_ratio_std": 0.0457
+  },
+  "occlusion_stats": {
+    "frames": 60,
+    "dot_fallback_active": false,
+    "dot_fallback_frames": 0,
+    "engaged_kf_frames": 10,
+    "dots_below4_frames": 34,
+    "no_head_detection_frames": 8
+  }
+}

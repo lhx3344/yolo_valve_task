@@ -1,0 +1,11 @@
+path: "D:/task_yolo/task4/data/detect"
+train:
+  - "images/train"
+  - "images/val"
+val: "images/val"
+test: "images/test"
+nc: 3
+names:
+  0: hand
+  1: nut
+  2: wrench

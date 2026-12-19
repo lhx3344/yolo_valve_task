@@ -1,0 +1,11 @@
+{
+  "task": "detect",
+  "weights": "runs/valve_960/weights/best.pt",
+  "imgsz": 960,
+  "split": "test",
+  "metrics/precision(B)": 0.8103373130492861,
+  "metrics/recall(B)": 0.5244671999392996,
+  "metrics/mAP50(B)": 0.4622816724774015,
+  "metrics/mAP50-95(B)": 0.3451017522254528,
+  "fitness": 0.3451017522254528
+}

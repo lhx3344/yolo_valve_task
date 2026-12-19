@@ -1,0 +1,117 @@
+{
+  "sequence": [
+    3,
+    1,
+    2
+  ],
+  "full_sequence": [
+    3,
+    1,
+    3,
+    2,
+    1,
+    3
+  ],
+  "verdict": {
+    "ok": true,
+    "reason": "",
+    "complete": false
+  },
+  "runs": [
+    {
+      "start": 0,
+      "end": 9,
+      "frames": 10,
+      "nut": 3,
+      "accum_deg": -79.6,
+      "pos": 1,
+      "neg": 4,
+      "steps": 7,
+      "direction": "CCW",
+      "consistency": 0.8
+    },
+    {
+      "start": 10,
+      "end": 18,
+      "frames": 9,
+      "nut": 1,
+      "accum_deg": 51.1,
+      "pos": 2,
+      "neg": 2,
+      "steps": 5,
+      "direction": "CW",
+      "consistency": 0.5
+    },
+    {
+      "start": 20,
+      "end": 22,
+      "frames": 3,
+      "nut": 3,
+      "accum_deg": 0.0,
+      "pos": 0,
+      "neg": 0,
+      "steps": 0,
+      "direction": "unknown",
+      "consistency": 0.0
+    },
+    {
+      "start": 23,
+      "end": 38,
+      "frames": 16,
+      "nut": 2,
+      "accum_deg": 33.8,
+      "pos": 1,
+      "neg": 0,
+      "steps": 1,
+      "direction": "CW",
+      "consistency": 1.0
+    },
+    {
+      "start": 39,
+      "end": 41,
+      "frames": 3,
+      "nut": 1,
+      "accum_deg": 0.0,
+      "pos": 0,
+      "neg": 0,
+      "steps": 0,
+      "direction": "unknown",
+      "consistency": 0.0
+    },
+    {
+      "start": 42,
+      "end": 47,
+      "frames": 6,
+      "nut": 3,
+      "accum_deg": 0.3,
+      "pos": 0,
+      "neg": 0,
+      "steps": 1,
+      "direction": "unknown",
+      "consistency": 0.0
+    }
+  ],
+  "pair_distances": [
+    {
+      "a": 3,
+      "b": 1,
+      "canonical_dist": 1.4142,
+      "diagonal": true
+    }
+  ],
+  "quad_stats": {
+    "frames": 59,
+    "side_mean_px": 114.42,
+    "diag_mean_px": 141.69,
+    "diag_side_ratio_mean": 1.3768,
+    "diag_side_ratio_std": 0.1219
+  },
+  "occlusion_stats": {
+    "frames": 60,
+    "dot_fallback_active": false,
+    "dot_fallback_frames": 0,
+    "engaged_kf_frames": 4,
+    "dots_below4_frames": 17,
+    "no_head_detection_frames": 11
+  }
+}

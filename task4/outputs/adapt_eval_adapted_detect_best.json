@@ -1,0 +1,31 @@
+{
+  "task": "detect",
+  "weights": "runs/detect_adapt_cmp/weights/best.pt",
+  "imgsz": 1280,
+  "split": "test",
+  "per_class": {
+    "hand": {
+      "P": 0.8867,
+      "R": 0.9514,
+      "AP50": 0.9584,
+      "AP50_95": 0.7083
+    },
+    "nut": {
+      "P": 0.7987,
+      "R": 0.987,
+      "AP50": 0.979,
+      "AP50_95": 0.6046
+    },
+    "wrench": {
+      "P": 0.8311,
+      "R": 0.5658,
+      "AP50": 0.7352,
+      "AP50_95": 0.4039
+    }
+  },
+  "metrics/precision(B)": 0.8388092363482111,
+  "metrics/recall(B)": 0.8347478382566101,
+  "metrics/mAP50(B)": 0.8908974257579297,
+  "metrics/mAP50-95(B)": 0.5722422873925765,
+  "fitness": 0.5722422873925765
+}

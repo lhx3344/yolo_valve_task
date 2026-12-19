@@ -1,0 +1,150 @@
+{
+  "sequence": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "full_sequence": [
+    3,
+    1,
+    2,
+    0,
+    3,
+    1,
+    2,
+    0
+  ],
+  "verdict": {
+    "ok": true,
+    "reason": "",
+    "complete": true
+  },
+  "runs": [
+    {
+      "start": 3,
+      "end": 10,
+      "frames": 8,
+      "nut": 3,
+      "accum_deg": -7.5,
+      "pos": 0,
+      "neg": 1,
+      "steps": 3,
+      "direction": "unknown",
+      "consistency": 1.0
+    },
+    {
+      "start": 12,
+      "end": 19,
+      "frames": 8,
+      "nut": 1,
+      "accum_deg": 56.8,
+      "pos": 1,
+      "neg": 0,
+      "steps": 5,
+      "direction": "CW",
+      "consistency": 1.0
+    },
+    {
+      "start": 20,
+      "end": 25,
+      "frames": 6,
+      "nut": 2,
+      "accum_deg": 53.3,
+      "pos": 2,
+      "neg": 0,
+      "steps": 4,
+      "direction": "CW",
+      "consistency": 1.0
+    },
+    {
+      "start": 26,
+      "end": 29,
+      "frames": 4,
+      "nut": 0,
+      "accum_deg": -34.1,
+      "pos": 0,
+      "neg": 1,
+      "steps": 2,
+      "direction": "CCW",
+      "consistency": 1.0
+    },
+    {
+      "start": 30,
+      "end": 35,
+      "frames": 6,
+      "nut": 3,
+      "accum_deg": 18.2,
+      "pos": 3,
+      "neg": 0,
+      "steps": 3,
+      "direction": "CW",
+      "consistency": 1.0
+    },
+    {
+      "start": 36,
+      "end": 43,
+      "frames": 8,
+      "nut": 1,
+      "accum_deg": -4.1,
+      "pos": 2,
+      "neg": 2,
+      "steps": 4,
+      "direction": "unknown",
+      "consistency": 0.5
+    },
+    {
+      "start": 44,
+      "end": 46,
+      "frames": 3,
+      "nut": 2,
+      "accum_deg": 0.0,
+      "pos": 0,
+      "neg": 0,
+      "steps": 1,
+      "direction": "unknown",
+      "consistency": 0.0
+    },
+    {
+      "start": 47,
+      "end": 58,
+      "frames": 12,
+      "nut": 0,
+      "accum_deg": 8.8,
+      "pos": 3,
+      "neg": 1,
+      "steps": 6,
+      "direction": "CW",
+      "consistency": 0.75
+    }
+  ],
+  "pair_distances": [
+    {
+      "a": 3,
+      "b": 1,
+      "canonical_dist": 1.4142,
+      "diagonal": true
+    },
+    {
+      "a": 2,
+      "b": 0,
+      "canonical_dist": 1.4142,
+      "diagonal": true
+    }
+  ],
+  "quad_stats": {
+    "frames": 55,
+    "side_mean_px": 112.61,
+    "diag_mean_px": 158.91,
+    "diag_side_ratio_mean": 1.4113,
+    "diag_side_ratio_std": 0.0128
+  },
+  "occlusion_stats": {
+    "frames": 60,
+    "dot_fallback_active": true,
+    "dot_fallback_frames": 55,
+    "engaged_kf_frames": 18,
+    "dots_below4_frames": 60,
+    "no_head_detection_frames": 17
+  }
+}

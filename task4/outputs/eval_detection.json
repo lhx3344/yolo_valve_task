@@ -1,0 +1,24 @@
+{
+  "detect": {
+    "task": "detect",
+    "weights": "D:/task_yolo/task4\\runs\\detect_1280\\weights\\best.pt",
+    "imgsz": 1280,
+    "conf": 0.001,
+    "metrics/precision(B)": 0.7295479199886472,
+    "metrics/recall(B)": 0.7824663910395886,
+    "metrics/mAP50(B)": 0.8119195782153702,
+    "metrics/mAP50-95(B)": 0.44744352775666046,
+    "fitness": 0.44744352775666046
+  },
+  "obb": {
+    "task": "obb",
+    "weights": "D:/task_yolo/task4\\runs\\obb_1280\\weights\\best.pt",
+    "imgsz": 1280,
+    "conf": 0.001,
+    "metrics/precision(B)": 0.9058570106853768,
+    "metrics/recall(B)": 0.8139622220667444,
+    "metrics/mAP50(B)": 0.8564157507373439,
+    "metrics/mAP50-95(B)": 0.6420760584611512,
+    "fitness": 0.6420760584611512
+  }
+}

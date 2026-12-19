@@ -1,0 +1,44 @@
+{
+  "weights": "runs/pose_adapt/weights/last.pt",
+  "split": "test",
+  "conf": 0.25,
+  "total_gt": 205,
+  "matched": 192,
+  "val_metrics": {
+    "metrics/precision(B)": 0.9888,
+    "metrics/recall(B)": 0.8944,
+    "metrics/mAP50(B)": 0.94,
+    "metrics/mAP50-95(B)": 0.6964,
+    "metrics/precision(P)": 0.9606,
+    "metrics/recall(P)": 0.9278,
+    "metrics/mAP50(P)": 0.9563,
+    "metrics/mAP50-95(P)": 0.9507,
+    "fitness": 1.6471
+  },
+  "per_kpt": {
+    "tip1": {
+      "n": 197,
+      "PCK05": 0.665,
+      "PCK10": 0.8985,
+      "med": 0.0371
+    },
+    "tip2": {
+      "n": 197,
+      "PCK05": 0.5838,
+      "PCK10": 0.868,
+      "med": 0.0412
+    },
+    "center": {
+      "n": 197,
+      "PCK05": 0.8883,
+      "PCK10": 0.9492,
+      "med": 0.0189
+    }
+  },
+  "all": {
+    "n": 591,
+    "PCK05": 0.7124,
+    "PCK10": 0.9052,
+    "med": 0.0335
+  }
+}

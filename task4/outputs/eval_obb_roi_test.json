@@ -1,0 +1,11 @@
+{
+  "task": "obb",
+  "weights": "runs/obb_roi2/weights/best.pt",
+  "imgsz": 1280,
+  "split": "test",
+  "metrics/precision(B)": 0.8816034536967228,
+  "metrics/recall(B)": 0.8198198198198199,
+  "metrics/mAP50(B)": 0.8464423499690474,
+  "metrics/mAP50-95(B)": 0.5753972283623445,
+  "fitness": 0.5753972283623445
+}

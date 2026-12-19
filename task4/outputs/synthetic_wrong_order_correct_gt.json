@@ -1,0 +1,23 @@
+{
+  "name": "synthetic_wrong_order_correct",
+  "source": "test_720_clipB_part1",
+  "frames": 30,
+  "intended_sequence": [
+    4,
+    2,
+    3,
+    1
+  ],
+  "intended_sequence0": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "verdict": {
+    "ok": true,
+    "reason": "",
+    "complete": true
+  },
+  "note": "constructed by reordering real operation segments; not real footage"
+}

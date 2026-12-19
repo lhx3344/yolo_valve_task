@@ -1,0 +1,254 @@
+{
+  "original": {
+    "images": 881,
+    "objects": 7663,
+    "unlabeled_extra": 13,
+    "extra_names": [
+      "e2365845-frame_000060_jpg.rf.9CMRpBcHAFPdXc9glFxC - 副本.jpg",
+      "frame_43_3895_jpg.rf.7u3lMhVS4FPyP4DaWXsi - 副本.jpg",
+      "frame_44_3900_jpg.rf.cm4xcrskHEgJv8q8rjjE - 副本.jpg",
+      "frame_46_4934_jpg.rf.ozd6vHEocmQDV810R9Yq - 副本.jpg",
+      "frame_48_4937_jpg.rf.t00R62JMVRJfPoGEaGyS - 副本.jpg",
+      "frame_49_4939_jpg.rf.f0MTFxpt8Uk21t2FwCg7 - 副本.jpg",
+      "frame_50_4940_jpg.rf.1FOVz0XVotCSEC0UTqua - 副本.jpg",
+      "frame_53_4943_jpg.rf.1hMX1zOADu99d4AC29OZ - 副本.jpg",
+      "frame_55_4946_jpg.rf.AppI3470QlaMpWqRMNUl - 副本.jpg",
+      "frame_56_4947_jpg.rf.IwrPbEGEyQHDOFVvq9oH - 副本.jpg",
+      "frame_57_4948_jpg.rf.dR3lZ7lzwqADiqyMLjLp - 副本.jpg",
+      "frame_58_4949_jpg.rf.yF7zUBrwF75jerdxql2l - 副本.jpg",
+      "frame_60_4953_jpg.rf.3cUFzu3OrmXuLKBBkCqc - 副本.jpg"
+    ],
+    "class_counts": {
+      "hand": 1835,
+      "nut": 3184,
+      "plastic_cover": 8,
+      "shutoff_valve": 424,
+      "shutoff_valve_part": 238,
+      "spring_1": 43,
+      "spring_2": 3,
+      "valve_body": 428,
+      "valve_cover": 269,
+      "valve_sleeve": 209,
+      "wrench": 1022
+    },
+    "class_split": {
+      "train": {
+        "hand": 1468,
+        "nut": 2533,
+        "plastic_cover": 6,
+        "shutoff_valve": 328,
+        "shutoff_valve_part": 188,
+        "spring_1": 37,
+        "spring_2": 2,
+        "valve_body": 349,
+        "valve_cover": 217,
+        "valve_sleeve": 166,
+        "wrench": 816
+      },
+      "valid": {
+        "hand": 156,
+        "nut": 279,
+        "plastic_cover": 1,
+        "shutoff_valve": 33,
+        "shutoff_valve_part": 24,
+        "spring_1": 2,
+        "spring_2": 1,
+        "valve_body": 41,
+        "valve_cover": 26,
+        "valve_sleeve": 21,
+        "wrench": 91
+      },
+      "test": {
+        "hand": 211,
+        "nut": 372,
+        "plastic_cover": 1,
+        "shutoff_valve": 63,
+        "shutoff_valve_part": 26,
+        "spring_1": 4,
+        "valve_body": 38,
+        "valve_cover": 26,
+        "valve_sleeve": 22,
+        "wrench": 115
+      }
+    },
+    "split_family": {
+      "train": {
+        "1080p_noM": 380,
+        "1080p_M": 167,
+        "720p": 156
+      },
+      "valid": {
+        "1080p_noM": 38,
+        "1080p_M": 21,
+        "720p": 17
+      },
+      "test": {
+        "1080p_noM": 69,
+        "1080p_M": 22,
+        "720p": 11
+      }
+    },
+    "family_total": {
+      "1080p_noM": 487,
+      "1080p_M": 210,
+      "720p": 184
+    },
+    "objects_per_image": {
+      "mean": 8.7,
+      "median": 8.0,
+      "max": 12
+    },
+    "images_with_wrench": 881,
+    "nut_per_image": {
+      "3": 145,
+      "4": 652,
+      "2": 57,
+      "1": 27
+    }
+  },
+  "task4_detect": {
+    "splits": {
+      "train": {
+        "images": 487,
+        "objects": 3291,
+        "class_counts": {
+          "hand": 1113,
+          "nut": 1690,
+          "wrench": 488
+        }
+      },
+      "val": {
+        "images": 210,
+        "objects": 1597,
+        "class_counts": {
+          "hand": 412,
+          "nut": 835,
+          "wrench": 350
+        }
+      },
+      "test": {
+        "images": 184,
+        "objects": 1153,
+        "class_counts": {
+          "hand": 310,
+          "nut": 659,
+          "wrench": 184
+        }
+      }
+    },
+    "class_counts": {
+      "hand": 1835,
+      "nut": 3184,
+      "wrench": 1022
+    },
+    "median_size": {
+      "hand": [
+        245.0,
+        260.9
+      ],
+      "nut": [
+        29.0,
+        28.0
+      ],
+      "wrench": [
+        96.0,
+        248.0
+      ]
+    },
+    "small_ratio": {
+      "hand": 0.0,
+      "nut": 0.7651,
+      "wrench": 0.0
+    },
+    "objects_per_image": {
+      "mean": 6.86,
+      "median": 7.0,
+      "max": 8
+    },
+    "nut_per_image": {
+      "3": 145,
+      "4": 652,
+      "2": 57,
+      "1": 27
+    }
+  },
+  "task4_obb": {
+    "splits": {
+      "train": {
+        "images": 380,
+        "objects": 1732,
+        "class_counts": {
+          "wrench_head": 559,
+          "valve_dot": 1173
+        }
+      },
+      "val": {
+        "images": 167,
+        "objects": 1158,
+        "class_counts": {
+          "wrench_head": 501,
+          "valve_dot": 657
+        }
+      },
+      "test": {
+        "images": 156,
+        "objects": 712,
+        "class_counts": {
+          "wrench_head": 216,
+          "valve_dot": 496
+        }
+      }
+    },
+    "class_counts": {
+      "wrench_head": 1276,
+      "valve_dot": 2326
+    },
+    "median_size": {
+      "wrench_head": [
+        52.9,
+        49.7
+      ],
+      "valve_dot": [
+        17.1,
+        17.5
+      ]
+    },
+    "small_ratio": {
+      "wrench_head": 0.0125,
+      "valve_dot": 1.0
+    },
+    "median_angle": {
+      "wrench_head": -32.7,
+      "valve_dot": -90.0
+    }
+  },
+  "task4_pose": {
+    "splits": {
+      "train": {
+        "images": 370,
+        "instances": 523
+      },
+      "val": {
+        "images": 167,
+        "instances": 494
+      },
+      "test": {
+        "images": 152,
+        "instances": 205
+      }
+    },
+    "median_tip_width": 25.5,
+    "p90_tip_width": 31.62,
+    "median_center_offset": 12.76,
+    "p90_center_offset": 16.52,
+    "median_bbox_diag": 91.63,
+    "center_offset_ratio": 0.519
+  },
+  "duplicates": {
+    "total_labeled": 881,
+    "exact_groups": 0,
+    "exact_examples": [],
+    "near_pairs_2": 1782,
+    "near_pairs_4": 7183
+  }
+}

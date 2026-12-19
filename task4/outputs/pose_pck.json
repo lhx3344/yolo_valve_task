@@ -1,0 +1,44 @@
+{
+  "weights": "D:/task_yolo/task4\\runs\\pose_1280\\weights\\best.pt",
+  "split": "test",
+  "conf": 0.25,
+  "total_gt": 205,
+  "matched": 168,
+  "val_metrics": {
+    "metrics/precision(B)": 0.7836,
+    "metrics/recall(B)": 0.7707,
+    "metrics/mAP50(B)": 0.8185,
+    "metrics/mAP50-95(B)": 0.5306,
+    "metrics/precision(P)": 0.7691,
+    "metrics/recall(P)": 0.7902,
+    "metrics/mAP50(P)": 0.8342,
+    "metrics/mAP50-95(P)": 0.8159,
+    "fitness": 1.3465
+  },
+  "per_kpt": {
+    "tip1": {
+      "n": 190,
+      "PCK05": 0.1316,
+      "PCK10": 0.6579,
+      "med": 0.0801
+    },
+    "tip2": {
+      "n": 190,
+      "PCK05": 0.1053,
+      "PCK10": 0.6737,
+      "med": 0.0792
+    },
+    "center": {
+      "n": 190,
+      "PCK05": 0.7526,
+      "PCK10": 0.8737,
+      "med": 0.0389
+    }
+  },
+  "all": {
+    "n": 570,
+    "PCK05": 0.3298,
+    "PCK10": 0.7351,
+    "med": 0.068
+  }
+}

@@ -1,0 +1,21 @@
+# IDE
+.idea/
+
+# Raw course dataset (not redistributed)
+考核任务数据/
+
+# Derived datasets (rebuilt by task4/scripts/01_prepare_datasets.py)
+task4/data/*
+!task4/data/*.yaml
+!task4/data/splits.csv
+
+# Training runs: keep only best weights
+task4/runs/**
+!task4/runs/*/
+!task4/runs/*/weights/
+!task4/runs/*/weights/best.pt
+
+# Demo/output videos
+task4/outputs/**/*.mp4
+task4/outputs/*.mp4
+task4/outputs/_video_cache/

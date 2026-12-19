@@ -1,0 +1,50 @@
+{
+  "sequence": [
+    2
+  ],
+  "full_sequence": [
+    2
+  ],
+  "verdict": {
+    "ok": false,
+    "reason": "fewer than 2 operations",
+    "complete": false
+  },
+  "runs": [
+    {
+      "start": 7,
+      "end": 13,
+      "frames": 7,
+      "observed": 2,
+      "nut": 2,
+      "accum_deg": -79.8,
+      "pos": 0,
+      "neg": 3,
+      "steps": 3,
+      "direction": "CCW",
+      "consistency": 1.0
+    }
+  ],
+  "pair_distances": [],
+  "quad_stats": {
+    "frames": 22,
+    "side_mean_px": 113.63,
+    "diag_mean_px": 160.7,
+    "diag_side_ratio_mean": 1.4142,
+    "diag_side_ratio_std": 0.0
+  },
+  "occlusion_stats": {
+    "frames": 25,
+    "dot_fallback_active": false,
+    "dot_fallback_frames": 0,
+    "engaged_kf_frames": 5,
+    "dots_below4_frames": 11,
+    "no_head_detection_frames": 17
+  },
+  "contact_stats": {
+    "accepted": 4,
+    "rejected": 3,
+    "missing": 2,
+    "fallback": 3
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "synthetic_wrong_order",
+  "source": "test_720_clipB_part1",
+  "frames": 30,
+  "intended_sequence": [
+    4,
+    3,
+    2,
+    1
+  ],
+  "intended_sequence0": [
+    3,
+    2,
+    1,
+    0
+  ],
+  "verdict": {
+    "ok": false,
+    "reason": "first pair not diagonal",
+    "complete": true
+  },
+  "note": "constructed by reordering real operation segments; not real footage"
+}

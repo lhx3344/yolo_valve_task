@@ -1,0 +1,39 @@
+{
+  "video": "test_720_clipA",
+  "gt_first_sequence": [
+    3,
+    2,
+    1
+  ],
+  "gt_full_sequence": [
+    3,
+    2,
+    1
+  ],
+  "gt_verdict": {
+    "ok": false,
+    "reason": "first two nuts are not diagonal",
+    "complete": false
+  },
+  "pred_first_sequence": [],
+  "pred_full_sequence": [],
+  "pred_verdict": {
+    "ok": false,
+    "reason": "fewer than 2 operations",
+    "complete": false
+  },
+  "alignment_permutation": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "pred_aligned_first": [],
+  "pred_aligned_full": [],
+  "exact_sequence_match": false,
+  "verdict_agreement": true,
+  "frame_label_agreement": 0.0,
+  "frame_label_agree": 0,
+  "frame_label_compared": 0,
+  "frames": 32
+}

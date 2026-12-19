@@ -1,0 +1,76 @@
+{
+  "sequence": [
+    3,
+    2,
+    1
+  ],
+  "full_sequence": [
+    3,
+    2,
+    1
+  ],
+  "verdict": {
+    "ok": false,
+    "reason": "first two nuts are not diagonal",
+    "complete": false
+  },
+  "runs": [
+    {
+      "start": 1,
+      "end": 6,
+      "frames": 6,
+      "nut": 3,
+      "accum_deg": -1.4,
+      "pos": 0,
+      "neg": 1,
+      "steps": 1,
+      "direction": "unknown",
+      "consistency": 1.0
+    },
+    {
+      "start": 8,
+      "end": 18,
+      "frames": 11,
+      "nut": 2,
+      "accum_deg": -9.4,
+      "pos": 1,
+      "neg": 4,
+      "steps": 6,
+      "direction": "CCW",
+      "consistency": 0.8
+    },
+    {
+      "start": 20,
+      "end": 26,
+      "frames": 7,
+      "nut": 1,
+      "accum_deg": 0.0,
+      "pos": 0,
+      "neg": 0,
+      "steps": 2,
+      "direction": "unknown",
+      "consistency": 0.0
+    }
+  ],
+  "pair_distances": [
+    {
+      "a": 3,
+      "b": 2,
+      "canonical_dist": 1.0,
+      "diagonal": false
+    }
+  ],
+  "quad_stats": {
+    "frames": 30,
+    "side_mean_px": 113.62,
+    "diag_mean_px": 160.69,
+    "diag_side_ratio_mean": 1.4142,
+    "diag_side_ratio_std": 0.0
+  },
+  "occlusion_stats": {
+    "frames": 32,
+    "engaged_kf_frames": 4,
+    "dots_below4_frames": 15,
+    "no_head_detection_frames": 20
+  }
+}

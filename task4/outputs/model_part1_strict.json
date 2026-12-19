@@ -1,0 +1,150 @@
+{
+  "sequence": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "full_sequence": [
+    3,
+    1,
+    2,
+    0,
+    3,
+    2,
+    0
+  ],
+  "verdict": {
+    "ok": true,
+    "reason": "",
+    "complete": true
+  },
+  "runs": [
+    {
+      "start": 1,
+      "end": 7,
+      "frames": 7,
+      "observed": 4,
+      "nut": 3,
+      "accum_deg": 9.8,
+      "pos": 2,
+      "neg": 1,
+      "steps": 3,
+      "direction": "CW",
+      "consistency": 0.67
+    },
+    {
+      "start": 8,
+      "end": 16,
+      "frames": 9,
+      "observed": 5,
+      "nut": 1,
+      "accum_deg": -50.5,
+      "pos": 1,
+      "neg": 2,
+      "steps": 3,
+      "direction": "CCW",
+      "consistency": 0.67
+    },
+    {
+      "start": 18,
+      "end": 24,
+      "frames": 7,
+      "observed": 4,
+      "nut": 2,
+      "accum_deg": -52.9,
+      "pos": 0,
+      "neg": 1,
+      "steps": 1,
+      "direction": "CCW",
+      "consistency": 1.0
+    },
+    {
+      "start": 25,
+      "end": 28,
+      "frames": 4,
+      "observed": 3,
+      "nut": 0,
+      "accum_deg": 51.3,
+      "pos": 2,
+      "neg": 0,
+      "steps": 2,
+      "direction": "CW",
+      "consistency": 1.0
+    },
+    {
+      "start": 29,
+      "end": 37,
+      "frames": 9,
+      "observed": 6,
+      "nut": 3,
+      "accum_deg": 61.8,
+      "pos": 4,
+      "neg": 0,
+      "steps": 4,
+      "direction": "CW",
+      "consistency": 1.0
+    },
+    {
+      "start": 42,
+      "end": 47,
+      "frames": 6,
+      "observed": 3,
+      "nut": 2,
+      "accum_deg": 10.8,
+      "pos": 1,
+      "neg": 1,
+      "steps": 2,
+      "direction": "CW",
+      "consistency": 0.5
+    },
+    {
+      "start": 48,
+      "end": 58,
+      "frames": 11,
+      "observed": 7,
+      "nut": 0,
+      "accum_deg": 14.2,
+      "pos": 3,
+      "neg": 1,
+      "steps": 4,
+      "direction": "CW",
+      "consistency": 0.75
+    }
+  ],
+  "pair_distances": [
+    {
+      "a": 3,
+      "b": 1,
+      "canonical_dist": 1.4142,
+      "diagonal": true
+    },
+    {
+      "a": 2,
+      "b": 0,
+      "canonical_dist": 1.4142,
+      "diagonal": true
+    }
+  ],
+  "quad_stats": {
+    "frames": 60,
+    "side_mean_px": 113.89,
+    "diag_mean_px": 161.06,
+    "diag_side_ratio_mean": 1.4142,
+    "diag_side_ratio_std": 0.0
+  },
+  "occlusion_stats": {
+    "frames": 60,
+    "dot_fallback_active": false,
+    "dot_fallback_frames": 0,
+    "engaged_kf_frames": 0,
+    "dots_below4_frames": 7,
+    "no_head_detection_frames": 0
+  },
+  "contact_stats": {
+    "accepted": 33,
+    "rejected": 12,
+    "missing": 11,
+    "fallback": 0
+  }
+}

@@ -1,0 +1,11 @@
+path: "D:/task_yolo/task4/data"
+train:
+  - "pose/images/train"
+  - "pose_clipA/images"
+val: "pose/images/val"
+test: "pose_clipB/images"
+nc: 1
+names:
+  0: wrench_head
+kpt_shape: [3, 3]
+flip_idx: [1, 0, 2]

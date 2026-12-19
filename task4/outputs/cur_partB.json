@@ -1,0 +1,63 @@
+{
+  "video": "videotest_partB",
+  "gt_first_sequence": [],
+  "gt_full_sequence": [],
+  "gt_verdict": {
+    "ok": false,
+    "reason": "fewer than 2 operations",
+    "complete": false
+  },
+  "pred_first_sequence": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "pred_full_sequence": [
+    3,
+    1,
+    2,
+    0,
+    3,
+    1,
+    2,
+    0,
+    0,
+    3
+  ],
+  "pred_verdict": {
+    "ok": true,
+    "reason": "",
+    "complete": true
+  },
+  "alignment_permutation": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "pred_aligned_first": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "pred_aligned_full": [
+    3,
+    1,
+    2,
+    0,
+    3,
+    1,
+    2,
+    0,
+    0,
+    3
+  ],
+  "exact_sequence_match": false,
+  "verdict_agreement": false,
+  "frame_label_agreement": 0.0,
+  "frame_label_agree": 0,
+  "frame_label_compared": 0,
+  "frames": 0
+}

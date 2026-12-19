@@ -1,0 +1,55 @@
+{
+  "detect": {
+    "1280": {
+      "metrics/precision(B)": 0.7294,
+      "metrics/recall(B)": 0.7825,
+      "metrics/mAP50(B)": 0.8119,
+      "metrics/mAP50-95(B)": 0.4474,
+      "fitness": 0.4474
+    },
+    "1280tta": {
+      "metrics/precision(B)": 0.8337,
+      "metrics/recall(B)": 0.8069,
+      "metrics/mAP50(B)": 0.8688,
+      "metrics/mAP50-95(B)": 0.5298,
+      "fitness": 0.5298
+    },
+    "1536": {
+      "metrics/precision(B)": 0.5619,
+      "metrics/recall(B)": 0.6233,
+      "metrics/mAP50(B)": 0.5877,
+      "metrics/mAP50-95(B)": 0.2179,
+      "fitness": 0.2179
+    },
+    "1920": {
+      "metrics/precision(B)": 0.2594,
+      "metrics/recall(B)": 0.2795,
+      "metrics/mAP50(B)": 0.1695,
+      "metrics/mAP50-95(B)": 0.0446,
+      "fitness": 0.0446
+    }
+  },
+  "obb": {
+    "1280": {
+      "metrics/precision(B)": 0.9058,
+      "metrics/recall(B)": 0.814,
+      "metrics/mAP50(B)": 0.8564,
+      "metrics/mAP50-95(B)": 0.6421,
+      "fitness": 0.6421
+    },
+    "1280tta": {
+      "metrics/precision(B)": 0.9058,
+      "metrics/recall(B)": 0.814,
+      "metrics/mAP50(B)": 0.8564,
+      "metrics/mAP50-95(B)": 0.6421,
+      "fitness": 0.6421
+    },
+    "1536": {
+      "metrics/precision(B)": 0.7258,
+      "metrics/recall(B)": 0.7752,
+      "metrics/mAP50(B)": 0.7347,
+      "metrics/mAP50-95(B)": 0.5193,
+      "fitness": 0.5193
+    }
+  }
+}

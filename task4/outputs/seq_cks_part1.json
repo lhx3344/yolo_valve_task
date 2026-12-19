@@ -1,0 +1,69 @@
+{
+  "video": "test_720_clipB_part1",
+  "gt_first_sequence": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "gt_full_sequence": [
+    3,
+    1,
+    2,
+    0,
+    3,
+    1,
+    2,
+    0
+  ],
+  "gt_verdict": {
+    "ok": true,
+    "reason": "",
+    "complete": true
+  },
+  "pred_first_sequence": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "pred_full_sequence": [
+    3,
+    1,
+    2,
+    0,
+    3,
+    0
+  ],
+  "pred_verdict": {
+    "ok": true,
+    "reason": "",
+    "complete": true
+  },
+  "alignment_permutation": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "pred_aligned_first": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "pred_aligned_full": [
+    3,
+    1,
+    2,
+    0,
+    3,
+    0
+  ],
+  "exact_sequence_match": true,
+  "verdict_agreement": true,
+  "frame_label_agreement": 1.0,
+  "frame_label_agree": 19,
+  "frame_label_compared": 19,
+  "frames": 60
+}

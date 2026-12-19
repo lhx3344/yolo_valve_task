@@ -1,0 +1,22 @@
+{
+  "sequence": [],
+  "full_sequence": [],
+  "verdict": {
+    "ok": false,
+    "reason": "fewer than 2 operations",
+    "complete": false
+  },
+  "runs": [],
+  "pair_distances": [],
+  "quad_stats": {
+    "frames": 0
+  },
+  "occlusion_stats": {
+    "frames": 60,
+    "dot_fallback_active": false,
+    "dot_fallback_frames": 0,
+    "engaged_kf_frames": 0,
+    "dots_below4_frames": 60,
+    "no_head_detection_frames": 17
+  }
+}

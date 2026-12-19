@@ -1,0 +1,70 @@
+{
+  "sequence": [
+    3,
+    2,
+    1
+  ],
+  "full_sequence": [
+    3,
+    2,
+    1
+  ],
+  "verdict": {
+    "ok": false,
+    "reason": "first two nuts are not diagonal",
+    "complete": false
+  },
+  "runs": [
+    {
+      "start": 1,
+      "end": 5,
+      "frames": 5,
+      "nut": 3,
+      "accum_deg": 0.0,
+      "pos": 0,
+      "neg": 0,
+      "steps": 0,
+      "direction": "unknown",
+      "consistency": 0.0
+    },
+    {
+      "start": 6,
+      "end": 19,
+      "frames": 14,
+      "nut": 2,
+      "accum_deg": -49.8,
+      "pos": 0,
+      "neg": 7,
+      "steps": 10,
+      "direction": "CCW",
+      "consistency": 1.0
+    },
+    {
+      "start": 20,
+      "end": 26,
+      "frames": 7,
+      "nut": 1,
+      "accum_deg": -20.6,
+      "pos": 0,
+      "neg": 1,
+      "steps": 2,
+      "direction": "CCW",
+      "consistency": 1.0
+    }
+  ],
+  "pair_distances": [
+    {
+      "a": 3,
+      "b": 2,
+      "canonical_dist": 1.0,
+      "diagonal": false
+    }
+  ],
+  "quad_stats": {
+    "frames": 30,
+    "side_mean_px": 114.39,
+    "diag_mean_px": 161.76,
+    "diag_side_ratio_mean": 1.4142,
+    "diag_side_ratio_std": 0.0001
+  }
+}

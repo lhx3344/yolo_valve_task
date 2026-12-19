@@ -1,0 +1,106 @@
+{
+  "sequence": [
+    3
+  ],
+  "full_sequence": [
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "verdict": {
+    "ok": false,
+    "reason": "fewer than 2 operations",
+    "complete": false
+  },
+  "runs": [
+    {
+      "start": 859,
+      "end": 874,
+      "frames": 16,
+      "observed": 12,
+      "nut": 3,
+      "accum_deg": -1.8,
+      "pos": 5,
+      "neg": 4,
+      "steps": 11,
+      "direction": "unknown",
+      "consistency": 0.56
+    },
+    {
+      "start": 882,
+      "end": 887,
+      "frames": 6,
+      "observed": 2,
+      "nut": 3,
+      "accum_deg": 16.9,
+      "pos": 1,
+      "neg": 0,
+      "steps": 1,
+      "direction": "CW",
+      "consistency": 1.0
+    },
+    {
+      "start": 1028,
+      "end": 1036,
+      "frames": 9,
+      "observed": 5,
+      "nut": 3,
+      "accum_deg": -3.9,
+      "pos": 2,
+      "neg": 2,
+      "steps": 4,
+      "direction": "unknown",
+      "consistency": 0.5
+    },
+    {
+      "start": 1053,
+      "end": 1076,
+      "frames": 24,
+      "observed": 14,
+      "nut": 3,
+      "accum_deg": 41.2,
+      "pos": 8,
+      "neg": 4,
+      "steps": 13,
+      "direction": "CW",
+      "consistency": 0.67
+    },
+    {
+      "start": 1086,
+      "end": 1109,
+      "frames": 24,
+      "observed": 20,
+      "nut": 3,
+      "accum_deg": 63.3,
+      "pos": 11,
+      "neg": 8,
+      "steps": 19,
+      "direction": "CW",
+      "consistency": 0.58
+    }
+  ],
+  "pair_distances": [],
+  "quad_stats": {
+    "frames": 370,
+    "side_mean_px": 123.06,
+    "diag_mean_px": 173.07,
+    "diag_side_ratio_mean": 1.4051,
+    "diag_side_ratio_std": 0.0273
+  },
+  "occlusion_stats": {
+    "frames": 1124,
+    "dot_fallback_active": false,
+    "dot_fallback_frames": 0,
+    "engaged_kf_frames": 0,
+    "dots_below4_frames": 1039,
+    "no_head_detection_frames": 435
+  },
+  "contact_stats": {
+    "accepted": 58,
+    "rejected": 42,
+    "missing": 15,
+    "fallback": 0
+  }
+}

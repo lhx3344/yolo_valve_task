@@ -1,0 +1,25 @@
+{
+  "task": "obb",
+  "weights": "runs/obb_adapt_cmp/weights/last.pt",
+  "imgsz": 1280,
+  "split": "test",
+  "per_class": {
+    "wrench_head": {
+      "P": 0.9718,
+      "R": 0.9033,
+      "AP50": 0.9461,
+      "AP50_95": 0.8019
+    },
+    "valve_dot": {
+      "P": 0.9014,
+      "R": 0.9654,
+      "AP50": 0.9505,
+      "AP50_95": 0.7115
+    }
+  },
+  "metrics/precision(B)": 0.9366013494831738,
+  "metrics/recall(B)": 0.9343476581963686,
+  "metrics/mAP50(B)": 0.9482809517052619,
+  "metrics/mAP50-95(B)": 0.7567032179099781,
+  "fitness": 0.7567032179099781
+}

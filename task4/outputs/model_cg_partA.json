@@ -1,0 +1,72 @@
+{
+  "sequence": [
+    2,
+    1
+  ],
+  "full_sequence": [
+    2,
+    1
+  ],
+  "verdict": {
+    "ok": false,
+    "reason": "first two nuts are not diagonal",
+    "complete": false
+  },
+  "runs": [
+    {
+      "start": 5,
+      "end": 14,
+      "frames": 10,
+      "observed": 8,
+      "nut": 2,
+      "accum_deg": -57.0,
+      "pos": 1,
+      "neg": 4,
+      "steps": 5,
+      "direction": "CCW",
+      "consistency": 0.8
+    },
+    {
+      "start": 15,
+      "end": 21,
+      "frames": 7,
+      "observed": 2,
+      "nut": 1,
+      "accum_deg": 0.1,
+      "pos": 1,
+      "neg": 1,
+      "steps": 2,
+      "direction": "unknown",
+      "consistency": 0.5
+    }
+  ],
+  "pair_distances": [
+    {
+      "a": 2,
+      "b": 1,
+      "canonical_dist": 1.0,
+      "diagonal": false
+    }
+  ],
+  "quad_stats": {
+    "frames": 22,
+    "side_mean_px": 113.96,
+    "diag_mean_px": 161.16,
+    "diag_side_ratio_mean": 1.4142,
+    "diag_side_ratio_std": 0.0
+  },
+  "occlusion_stats": {
+    "frames": 25,
+    "dot_fallback_active": false,
+    "dot_fallback_frames": 0,
+    "engaged_kf_frames": 2,
+    "dots_below4_frames": 7,
+    "no_head_detection_frames": 0
+  },
+  "contact_stats": {
+    "accepted": 4,
+    "rejected": 8,
+    "missing": 1,
+    "fallback": 8
+  }
+}

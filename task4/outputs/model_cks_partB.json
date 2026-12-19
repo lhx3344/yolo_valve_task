@@ -1,0 +1,136 @@
+{
+  "sequence": [
+    3,
+    1,
+    2,
+    0
+  ],
+  "full_sequence": [
+    3,
+    1,
+    2,
+    0,
+    0,
+    3
+  ],
+  "verdict": {
+    "ok": true,
+    "reason": "",
+    "complete": true
+  },
+  "runs": [
+    {
+      "start": 0,
+      "end": 9,
+      "frames": 10,
+      "observed": 4,
+      "nut": 3,
+      "accum_deg": 23.1,
+      "pos": 2,
+      "neg": 1,
+      "steps": 3,
+      "direction": "CW",
+      "consistency": 0.67
+    },
+    {
+      "start": 10,
+      "end": 15,
+      "frames": 6,
+      "observed": 2,
+      "nut": 1,
+      "accum_deg": -57.3,
+      "pos": 0,
+      "neg": 1,
+      "steps": 1,
+      "direction": "CCW",
+      "consistency": 1.0
+    },
+    {
+      "start": 16,
+      "end": 20,
+      "frames": 5,
+      "observed": 2,
+      "nut": 2,
+      "accum_deg": 0.0,
+      "pos": 0,
+      "neg": 0,
+      "steps": 0,
+      "direction": "unknown",
+      "consistency": 0.0
+    },
+    {
+      "start": 21,
+      "end": 26,
+      "frames": 6,
+      "observed": 5,
+      "nut": 0,
+      "accum_deg": 52.7,
+      "pos": 3,
+      "neg": 0,
+      "steps": 3,
+      "direction": "CW",
+      "consistency": 1.0
+    },
+    {
+      "start": 40,
+      "end": 46,
+      "frames": 7,
+      "observed": 3,
+      "nut": 0,
+      "accum_deg": 0.4,
+      "pos": 1,
+      "neg": 1,
+      "steps": 2,
+      "direction": "unknown",
+      "consistency": 0.5
+    },
+    {
+      "start": 88,
+      "end": 94,
+      "frames": 7,
+      "observed": 2,
+      "nut": 3,
+      "accum_deg": 0.0,
+      "pos": 0,
+      "neg": 0,
+      "steps": 0,
+      "direction": "unknown",
+      "consistency": 0.0
+    }
+  ],
+  "pair_distances": [
+    {
+      "a": 3,
+      "b": 1,
+      "canonical_dist": 1.4142,
+      "diagonal": true
+    },
+    {
+      "a": 2,
+      "b": 0,
+      "canonical_dist": 1.4142,
+      "diagonal": true
+    }
+  ],
+  "quad_stats": {
+    "frames": 81,
+    "side_mean_px": 113.93,
+    "diag_mean_px": 161.01,
+    "diag_side_ratio_mean": 1.4134,
+    "diag_side_ratio_std": 0.0051
+  },
+  "occlusion_stats": {
+    "frames": 131,
+    "dot_fallback_active": false,
+    "dot_fallback_frames": 0,
+    "engaged_kf_frames": 0,
+    "dots_below4_frames": 55,
+    "no_head_detection_frames": 9
+  },
+  "contact_stats": {
+    "accepted": 21,
+    "rejected": 38,
+    "missing": 11,
+    "fallback": 0
+  }
+}
